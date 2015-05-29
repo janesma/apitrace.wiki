@@ -10,6 +10,14 @@ The workflow for frameretrace is intended to be similar to GPA Frame Analyzer fo
 
 http://gpa.helpmax.net/en/intel-graphics-performance-analyzers-help/intel-gpa-frame-analyzer/introduction-to-the-intel-gpa-frame-analyzer/
 
+I've made an effort to list out the main use cases for a fully-featured frame analysis tool.  The core workflow is: 
+
+ * Explore renders, shaders, state, and textures in a frame.  Use GPU metrics to identify which renders consume the most time.
+
+ * Alter shaders, state, uniforms, and texture settings for renders, and see the result in updated metrics and framebuffer images.
+
+ * Analyze a single frame on both windows and linux, to identify and root cause performance deltas between platforms.
+
 [[frameretrace use cases]]
 
 [[screen shots]]
