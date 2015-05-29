@@ -4,7 +4,7 @@ The frameretrace UI will provide visualizations for the following:
 
  * Searchable list of all the GL commands in the frame.  The user can select entries in the list, which will alter the selected render for the rest of the visualizations.
 
-Based on the selected render, the following visualizations will be displayed
+Based on the selected render(s), the following visualizations will be displayed
 
  * Render target images
 
