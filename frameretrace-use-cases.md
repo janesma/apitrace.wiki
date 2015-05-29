@@ -27,3 +27,5 @@ Based on the selected render(s), the following visualizations will be displayed
 [[performance metrics use cases]]
 
 [[uniform use cases]]
+
+[[texture use cases]]
