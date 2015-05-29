@@ -1,0 +1,1 @@
+[[progress bar while opening a trace]]
