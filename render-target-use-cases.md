@@ -1,0 +1,10 @@
+For the selected render, the associated render target image will be displayed, with the following options:
+
+ * the user may clear the framebuffer target before rendering, so the render target shows only the pixels rendered.  Otherwise the render target image will show all pixels drawn up to the selected render.
+
+ * the user may choose to have the selected render rasterize the pixels in a highlighted color, to clearly identify them.
+
+ * the user may display the depth buffer instead of the color buffer, if it exists.
+
+ * changes to state, uniforms, and shaders immediately re-render the displayed image based on updated inputs.
+
