@@ -15,5 +15,3 @@ http://gpa.helpmax.net/en/intel-graphics-performance-analyzers-help/intel-gpa-fr
 [[screen shots]]
 
 [[design considerations]]
-
-[[related efforts]]
