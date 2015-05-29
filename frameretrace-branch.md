@@ -21,5 +21,3 @@ I've made an effort to list out the main use cases for a fully-featured frame an
 [[frameretrace use cases]]
 
 [[screen shots]]
-
-[[design considerations]]
