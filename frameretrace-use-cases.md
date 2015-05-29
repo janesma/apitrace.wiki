@@ -1,0 +1,27 @@
+The frameretrace UI will provide visualizations for the following:
+
+ * Performance metrics on a per-render basis.  A bar chart will both display GPU metrics for each render, and allow the user to select which render the rest of the visualizations.
+
+ * Searchable list of all the GL commands in the frame.  The user can select entries in the list, which will alter the selected render for the rest of the visualizations.
+
+Based on the selected render, the following visualizations will be displayed
+
+ * Render target images
+
+ * GL state at the render
+
+ * Texture state
+
+ * GL commands
+
+ * Geometry visualization
+
+ * bound shaders
+
+[[shader use cases]]
+
+[[render target use cases]]
+
+[[state use cases]]
+
+[[performance metrics use cases]]
