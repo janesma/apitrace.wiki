@@ -25,3 +25,5 @@ Based on the selected render, the following visualizations will be displayed
 [[state use cases]]
 
 [[performance metrics use cases]]
+
+[[uniform use cases]]
