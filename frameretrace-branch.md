@@ -6,6 +6,10 @@ frameretrace creates a server process which exposes a socket to the UI.  The ser
 
 The UI commands the server process to retrace from the beginning of the frame to a specified draw call and provide results (framebuffer images, bound state, etc) back to the UI.  This is generally safe to do because of the repeatable nature of GL commands within a frame boundary.
 
+The workflow for frameretrace is intended to be similar to GPA Frame Analyzer for DirectX, a widely used frame debug/optimization tool.  Some descriptions of Frame Analyzer features can be seen here:
+
+http://gpa.helpmax.net/en/intel-graphics-performance-analyzers-help/intel-gpa-frame-analyzer/introduction-to-the-intel-gpa-frame-analyzer/
+
 [[frameretrace use cases]]
 
 [[screen shots]]
