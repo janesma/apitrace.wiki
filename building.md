@@ -10,6 +10,6 @@ Frameretrace uses the INTEL_performance_query extension which is implemented by 
 * https://github.com/rib/mesa.git branch: wip/rib/perf-query-type-switching
 * https://github.com/rib/linux    branch: wip/rib/oa-next
 
-INTEL_performance_query is supported on Windows by Intel's public OpenGL driver.  An internal "engineering" release of the Intel driver is necessary if you want to compare shader assembly code and metrics on Windows to Mesa's implementation.
+INTEL_performance_query is supported on Windows by Intel's public OpenGL driver.  An internal "engineering" build of Intel's Windows OpenGL driver is necessary if you want to compare shader assembly code and metrics on Windows to Mesa's implementation.
 
 
