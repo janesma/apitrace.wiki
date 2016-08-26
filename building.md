@@ -1,0 +1,15 @@
+Frameretrace adds ProtocolBuffers and some Qt packages as Apitrace prerequisites.
+
+TODO: provide list of packages needed for compilation on debian and other distros.
+
+TODO: provide build instructions for windows.
+
+Frameretrace uses the INTEL_performance_query extension which is implemented by Robert Bragg's patches to Mesa, libdrm, and the linux kernel:
+
+* https://github.com/rib/drm.git  branch: wip/rib/oa-next
+* https://github.com/rib/mesa.git branch: wip/rib/perf-query-type-switching
+* https://github.com/rib/linux    branch: wip/rib/oa-next
+
+INTEL_performance_query is supported on Windows by Intel's public OpenGL driver.  An internal "engineering" release of the Intel driver is necessary if you want to compare shader assembly code and metrics on Windows to Mesa's implementation.
+
+
