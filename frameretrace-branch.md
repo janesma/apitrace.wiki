@@ -18,6 +18,9 @@ I've made an effort to list out the main use cases for a fully-featured frame an
 
  * Analyze a single frame on both windows and linux, to identify and root cause performance deltas between platforms.
 
+The feature backlog for FrameRetrace is tracked here:
+https://www.pivotaltracker.com/n/projects/1471332
+
 [[building]]
 
 [[frameretrace use cases]]
