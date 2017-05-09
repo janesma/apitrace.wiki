@@ -13,12 +13,5 @@ Shaders for selected render are displayed and editable.  IR/assembly content was
 
 ![vertex shader - assembly](http://i.imgur.com/zGM0MKj.png)
 
-![vertex shader - assembly](http://i.imgur.com/zGM0MKj.png)
-
-![fragment shader](http://i.imgur.com/RtQFExS.png)
-
-![fragment shader - intermediate representation](http://i.imgur.com/hIK5UNo.png)
-
-![fragment shader - simd8 assembly](http://i.imgur.com/kaJVG1Q.png)
-
-![fragment shader - simd16 assembly](http://i.imgur.com/K5iTBsS.png)
+AUB is Intel's disassembly for batches as sent to the GPU.  Most AUB tools dump many gigabytes of data.   With a small patch to Mesa, FrameRetrace will show the AUB for selected renders.:
+![aub format](http://i.imgur.com/yiLN6fG.png)
