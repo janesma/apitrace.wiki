@@ -3,13 +3,10 @@
 when trace is playing up to the frame, a progress bar is displayed
 ![progress bar during open](http://i.imgur.com/GRHtQqb.png)
 
-The frame with final framebuffer displayed
-![before render selection](http://i.imgur.com/V2vSZp7.png)
+Selecting a set of renders in the bar graph displays images for all attached framebuffers at the selection, with optional highlighting.
+![Multiple render targets](http://i.imgur.com/kRFnvGX.png)
 
-Selecting a render on the right results in just that render being issued.  (Frame renders played up to the selection, but a clear is issued before selected render)
-![framebuffer for render](http://i.imgur.com/KSb3SzW.png)
-
-Shaders for selected render are displayed.  IR/assembly content was culled using INTEL_DEBUG=fs,vs environment variables.
+Shaders for selected render are displayed and editable.  IR/assembly content was culled using INTEL_DEBUG=fs,vs environment variables.  Editing shaders allows recompile for new metrics/render targets.
 ![vertex shader for render](http://i.imgur.com/UC5Ro3f.png)
 
 ![vertex shader - intermediate representation](http://i.imgur.com/wGDf6vP.png)
