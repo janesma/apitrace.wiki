@@ -1,4 +1,4 @@
-The frameretrace branch of Apitrace is a proof-of-concept effort to create a frame-analysis UI based on Apitrace.  Limiting retrace to a single frame allows the user to repeatedly and rapidly play the frame's calls without retracing the whole trace file.  
+The frameretrace branch of Apitrace is an effort to create a frame-analysis UI based on Apitrace.  Limiting retrace to a single frame allows the user to repeatedly and rapidly play the frame's calls without retracing the whole trace file.  
 
 Qapitrace provides access many aspects of a trace file.  Unfortunately, the command-line interface to the retrace tool limits the usability of qapitrace.  Accessing details for a frame or api call results in a full playback of the trace, which can be time consuming.  The process of debugging or optimizing a trace often requires exploration of the trace file, which is hampered by the slow retrace.
 
