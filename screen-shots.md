@@ -15,3 +15,6 @@ Shaders for selected render are displayed and editable.  IR/assembly content was
 
 AUB is Intel's disassembly for batches as sent to the GPU.  Most AUB tools dump many gigabytes of data.   With a small patch to Mesa, FrameRetrace will show the AUB for selected renders.:
 ![aub format](http://i.imgur.com/yiLN6fG.png)
+
+Uniform constants for the selected renders:
+![uniform constants](http://i.imgur.com/VLNTK9l.png)
