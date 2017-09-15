@@ -8,3 +8,6 @@ For the selected render, the associated render target image will be displayed, w
 
  * DONE: changes to state, uniforms, and shaders immediately re-render the displayed image based on updated inputs.
 
+ * Pixels will optionally be drawn with a color highlighting overdraw
+
+ * Pixels will be optionally drawn with a color showing the gpu cost of each pixel
