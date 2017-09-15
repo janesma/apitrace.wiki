@@ -2,7 +2,7 @@ frameretrace will display a bar graph that shows per-render metrics, and allows 
 
  * for each render, metrics will be collected over several retraces.  The variance of the metric data will be displayed in the graph.
 
- * the user selects which metric is to be graphed.  Metric availability is dependent on driver support.
+ * DONE: the user selects which metric is to be graphed.  Metric availability is dependent on driver support.
 
- * clicking, control-clicking, or dragging over a bar results in the selection of the associated renders.  Other visualizations (shader, state, render target images) are updated immediately based on the selection.
+ * DONE: clicking, shift-clicking, or dragging over a bar results in the selection of the associated renders.  Other visualizations (shader, state, render target images) are updated immediately based on the selection.
 
