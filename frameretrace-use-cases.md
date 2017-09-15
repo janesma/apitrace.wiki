@@ -6,17 +6,19 @@ The frameretrace UI will provide visualizations for the following:
 
 Based on the selected render(s), the following visualizations will be displayed
 
- * Render target images
+ * DONE: Render target images
 
  * GL state at the render
 
  * Texture state
 
- * GL commands
+ * DONE: GL commands
 
  * Geometry visualization
 
- * bound shaders
+ * DONE: bound shaders
+
+ * DONE: uniforms
 
 [[shader use cases]]
 
