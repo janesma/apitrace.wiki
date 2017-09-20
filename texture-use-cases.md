@@ -13,3 +13,5 @@ For the selected renders, bound textures are displayed.
  * the user can "select all renders that use this texture", to see the performance impact of the texture.
 
  * textures are sorted by the cumulative GPU duration for the selected renders where the texture is bound.
+
+ * texture format can be modified
