@@ -11,3 +11,5 @@ For the selected render, the associated render target image will be displayed, w
  * Pixels will optionally be drawn with a color highlighting overdraw
 
  * Pixels will be optionally drawn with a color showing the gpu cost of each pixel
+
+ * Pixel history will allow the user to select all renders that rendered to the pixel under the mouse
