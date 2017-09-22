@@ -9,6 +9,8 @@ On Debian, you need to install at least:
 * qtbase5-dev
 * qtdeclarative5-dev
 * qml-module-qtquick-dialogs
+* cmake
+* g++
 
 * TODO: qml packages are required at run-time
 
