@@ -8,6 +8,7 @@ On Debian, you need to install at least:
 * libpng16-dev
 * qtbase5-dev
 * qtdeclarative5-dev
+* qml-module-qtquick-dialogs
 
 * TODO: qml packages are required at run-time
 
