@@ -3,6 +3,7 @@ Frameretrace adds ProtocolBuffers and some Qt packages as Apitrace prerequisites
 On Debian, you need to install at least:
 * qtbase5-dev
 * protobuf-compiler
+* libdwarf-dev
 * libprotobuf-dev
 * libprocps-dev
 * libpng16-dev
