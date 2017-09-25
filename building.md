@@ -11,6 +11,7 @@ On Debian, you need to install at least:
 * qtdeclarative5-dev
 * qml-module-qtquick-controls
 * qml-module-qtquick-dialogs
+* qml-module-qt-labs-settings
 * cmake
 * g++
 
