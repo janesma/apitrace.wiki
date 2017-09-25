@@ -4,7 +4,7 @@ On Debian, you need to install at least:
 * qtbase5-dev
 * protobuf-compiler
 * libprotobuf-dev
-* libprocps4-dev
+* libprocps-dev
 * libpng16-dev
 * qtbase5-dev
 * qtdeclarative5-dev
