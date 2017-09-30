@@ -13,6 +13,7 @@ On Debian, you need to install at least:
 * qml-module-qtquick-dialogs
 * qml-module-qt-labs-settings
 * qml-module-qt-labs-folderlistmodel
+* qml-module-qtquick-controls2
 * cmake
 * g++
 
