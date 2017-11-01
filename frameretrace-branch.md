@@ -23,6 +23,8 @@ https://www.pivotaltracker.com/n/projects/1471332
 
 [[building]]
 
+[[troubleshooting]]
+
 [[frameretrace use cases]]
 
 [[screen shots]]
