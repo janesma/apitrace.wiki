@@ -31,3 +31,5 @@ Based on the selected render(s), the following visualizations will be displayed
 [[uniform use cases]]
 
 [[texture use cases]]
+
+[[geometry use cases]]
