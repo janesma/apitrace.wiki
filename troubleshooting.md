@@ -16,4 +16,4 @@ frameretrace forks a process to retrace the application, and communicates with i
 
 # I get compilation errors when I try to build FrameRetrace for Raspberry Pi
 
-For embedded targets, only the frameretrace_server executable needs to be cross-compiled.  [[embedded targets]]
+For embedded targets, only the frameretrace_server executable needs to be cross-compiled.  Attempting to compile all of ApiTrace will result in Qt/GL clashes when compiling qapitrace and frameretrace UIs.  [[embedded targets]]
