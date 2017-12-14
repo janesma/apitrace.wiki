@@ -1,0 +1,1 @@
+Embedded targets often cannot realistically run the OpenGL/Qt user interface, and would typically have problems with the mouse/keyboard interaction that is necessary to find bugs in FrameRetrace.
