@@ -13,3 +13,7 @@ frameretrace forks a process to retrace the application, and communicates with i
 (gdb) set follow-fork-mode child
 (gdb) run
 ```
+
+# I get compilation errors when I try to build FrameRetrace for Raspberry Pi
+
+For embedded targets, only the frameretrace_server executable needs to be cross-compiled.  [[embedded targets]]
