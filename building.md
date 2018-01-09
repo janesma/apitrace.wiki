@@ -29,4 +29,6 @@ Frameretrace uses the INTEL_performance_query extension which is implemented by 
 
 INTEL_performance_query is supported on Windows by Intel's public OpenGL driver.  An internal "engineering" build of Intel's Windows OpenGL driver is necessary if you want to compare shader assembly code and metrics on Windows to Mesa's implementation.
 
+Past -DENABLE_WAFFLE=ON to CMake to enable FrameRetrace tests.
+
 
