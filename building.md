@@ -7,6 +7,7 @@ On Debian, you need to install at least:
 * libprotobuf-dev
 * libprocps-dev
 * libpng16-dev
+* pkg-config
 * qtbase5-dev
 * qtdeclarative5-dev
 * qml-module-qtquick-controls
