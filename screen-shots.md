@@ -1,3 +1,7 @@
+FrameRetrace was demonstrated at FOSDEM 2018.  To see the latest capabilities, watch the presentation (demo starts around 10:00):
+
+ https://fosdem.org/2018/schedule/event/apitrace/
+
 ![open file dialog](http://i.imgur.com/GXcX4oW.png)
 
 when trace is playing up to the frame, a progress bar is displayed
