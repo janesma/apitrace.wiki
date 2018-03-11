@@ -2,28 +2,34 @@ Frameretrace adds ProtocolBuffers and some Qt packages as Apitrace prerequisites
 
 It also requires Qt 5.7 or later.
 
-On Debian, you need to install at least:
+On Debian, to build you need to install at least:
 * qtbase5-dev
 * protobuf-compiler
 * libdwarf-dev
 * libprotobuf-dev
 * libprocps-dev
-* libpng16-dev (or libpng-dev)
+* libpng16-dev (or libpng-dev >1.6)
 * pkg-config
 * qtbase5-dev
 * qtdeclarative5-dev
-* qml-module-qtquick-controls
-* qml-module-qtquick-dialogs
 * qml-module-qt-labs-settings
 * qml-module-qt-labs-folderlistmodel
+* qml-module-qtquick-controls
+* qml-module-qtquick-dialogs
 * qml-module-qtquick-controls2
 * cmake
 * g++
 
-On Debian, the qml packages required for Runtime:
+On Debian, the following qt/qml packages are required for Runtime:
+* libqt5concurrent5
+* libqt5opengl5
 * qml
+* qml-module-qt-labs-settings
+* qml-module-qt-labs-folderlistmodel
+* qml-module-qtquick-controls
+* qml-module-qtquick-dialogs
+* qml-module-qtquick-controls2
 * qml-module-qtquick-templates2
-* TODO: qml runtime packages list probably incomplete
 
 TODO: provide build instructions for windows.
 
