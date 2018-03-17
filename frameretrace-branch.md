@@ -21,7 +21,7 @@ I've made an effort to list out the main use cases for a fully-featured frame an
 The feature backlog for FrameRetrace is tracked here:
 https://www.pivotaltracker.com/n/projects/1471332
 
-[[building]]
+[[building frameretrace]]
 
 [[troubleshooting]]
 
