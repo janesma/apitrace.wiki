@@ -21,8 +21,10 @@ On Debian, to build you need to install at least:
 * g++
 
 To compile, run the following commands from the apitrace directory:
-`cmake -H. -Bbuild -DCMAKE_BUILD_TYPE=RelWithDebInfo`
-`make -C build`
+
+ `cmake -H. -Bbuild -DCMAKE_BUILD_TYPE=RelWithDebInfo`
+
+ `make -C build`
 
 Note: This is the same as building upstream apitrace. More detailed instructions can be found in `apitrace/docs/INSTALL.markdown`
 
