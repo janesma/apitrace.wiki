@@ -1,4 +1,4 @@
-Frameretrace adds ProtocolBuffers and some Qt packages as Apitrace prerequisites.
+Frameretrace adds ProtocolBuffers and some Qt/qml packages as Apitrace prerequisites.
 
 It also requires Qt 5.7 or later.
 
@@ -19,6 +19,14 @@ On Debian, to build you need to install at least:
 * qml-module-qtquick-controls2
 * cmake
 * g++
+
+To compile, run the following commands from the apitrace directory:
+`cmake -H. -Bbuild -DCMAKE_BUILD_TYPE=RelWithDebInfo`
+`make -C build`
+
+Note: This is the same as building upstream apitrace. More detailed instructions can be found in `apitrace/docs/INSTALL.markdown`
+
+Executables will be located in the `apitrace/build` directory.
 
 On Debian, the following qt/qml packages are required for Runtime:
 * libqt5concurrent5
