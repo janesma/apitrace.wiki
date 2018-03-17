@@ -2,7 +2,10 @@ Frameretrace adds ProtocolBuffers and some Qt/qml packages as Apitrace prerequis
 
 It also requires Qt 5.7 or later.
 
-On Debian, to build you need to install at least:
+## Building (Linux)
+### Build requirements
+
+On Debian, you need to install at least:
 * qtbase5-dev
 * protobuf-compiler
 * libdwarf-dev
@@ -20,17 +23,28 @@ On Debian, to build you need to install at least:
 * cmake
 * g++
 
-To compile, run the following commands from the apitrace directory:
+Mesa v17.2 or later and Linux Kernel v4.13 or later are also required.
+
+#### Compiling frameretrace
+Run the following commands from the `apitrace` directory:
 
  `cmake -H. -Bbuild -DCMAKE_BUILD_TYPE=RelWithDebInfo`
 
  `make -C build`
 
-Note: This is the same as building upstream apitrace. More detailed instructions can be found in `apitrace/docs/INSTALL.markdown`
+#### Compiling frameretrace_server
+To make only the frameretrace_server (eg: for embedded targets) use:
 
-Executables will be located in the `apitrace/build` directory.
+ `make -C build frameretrace_server`
 
-On Debian, the following qt/qml packages are required for Runtime:
+#### Binaries
+All compiled executables will be located in the `apitrace/build` directory.
+
+#### Build Notes
+This is basically the same process as building upstream apitrace. More detailed instructions can be found in `apitrace/docs/INSTALL.markdown`
+
+### Runtime requirements
+On Debian, the following qt/qml packages are required for frameretrace (runtime):
 * libqt5concurrent5
 * libqt5opengl5
 * qml
@@ -41,14 +55,16 @@ On Debian, the following qt/qml packages are required for Runtime:
 * qml-module-qtquick-controls2
 * qml-module-qtquick-templates2
 
+## Building on Windows
 TODO: provide build instructions for windows.
 
+## Notes
 Frameretrace uses the INTEL_performance_query extension which is implemented by recent Mesa and Linux:
 
 * Mesa: version 17.2 or later
 * Linux: version 4.13 or later
 
-INTEL_performance_query is supported on Windows by Intel's public OpenGL driver.  An internal "engineering" build of Intel's Windows OpenGL driver is necessary if you want to compare shader assembly code and metrics on Windows to Mesa's implementation.
+INTEL_performance_query is also supported on Windows by Intel's public OpenGL driver.  An internal "engineering" build of Intel's Windows OpenGL driver is necessary if you want to compare shader assembly code and metrics on Windows to Mesa's implementation.
 
-Past -DENABLE_WAFFLE=ON to CMake to enable FrameRetrace tests.
+Pass -DENABLE_WAFFLE=ON to CMake to enable FrameRetrace tests.
 
