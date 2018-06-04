@@ -4,11 +4,11 @@ For the selected render, the associated render target image will be displayed, w
 
  * DONE: the user may choose to have the selected render rasterize the pixels in a highlighted color, to clearly identify them.
 
- * the user may display the depth buffer instead of the color buffer, if it exists.
+ * DONE: the user may display the depth buffer instead of the color buffer, if it exists.
 
  * DONE: changes to state, uniforms, and shaders immediately re-render the displayed image based on updated inputs.
 
- * Pixels will optionally be drawn with a color highlighting overdraw
+ * DONE: Pixels will optionally be drawn with a color highlighting overdraw
 
  * Pixels will be optionally drawn with a color showing the gpu cost of each pixel
 
