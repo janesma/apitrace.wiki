@@ -6,7 +6,7 @@ The frameretrace UI will provide visualizations for the following:
 
 Based on the selected render(s), the following visualizations will be displayed
 
- * DONE: Render target images
+ * DONE: Render target images: [[render target use cases]]
 
  * DONE: GL state at the render
 
