@@ -8,7 +8,7 @@ Based on the selected render(s), the following visualizations will be displayed
 
  * DONE: Render target images
 
- * GL state at the render
+ * DONE: GL state at the render
 
  * Texture state
 
