@@ -43,6 +43,12 @@ All compiled executables will be located in the `apitrace/build` directory.
 #### Build Notes
 This is basically the same process as building upstream apitrace. More detailed instructions can be found in `apitrace/docs/INSTALL.markdown`
 
+If you have issues building from git after using `git fetch` to update to the latest code, try:
+
+ `git clean -fXd; git clean -nxd`
+
+This will remove any files and directories that aren't part of the git tree (eg: build output, configuration files, etc).
+
 ### Runtime requirements
 On Debian, the following qt/qml packages are required for frameretrace (runtime):
 * libqt5concurrent5
