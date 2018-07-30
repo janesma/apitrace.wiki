@@ -12,7 +12,7 @@ On the client side, the stub is reading the socket to get the protobuf response.
 
 So a call to IFrameRetrace follows this chain of control:
 
-`UI process <----> stub <----> protobuf-via-socket <----> skeleton <----> server process`
+`UI process <--> stub <--> protobuf-via-socket <--> skeleton <--> server process`
 
 The protobuf messages are defined in retrace/daemon/playback.proto
 The skeleton/stub classes are in retrace/daemon/glframe_retrace_skeleton.hpp and retrace/daemon/glframe_retrace_stub.hpp
