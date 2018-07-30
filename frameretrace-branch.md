@@ -28,3 +28,5 @@ The feature backlog for FrameRetrace is tracked here:
 [[frameretrace use cases]]
 
 [[screen shots]]
+
+[[high level design]]
