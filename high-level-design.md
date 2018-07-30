@@ -18,3 +18,5 @@ The protobuf messages are defined in retrace/daemon/playback.proto
 The skeleton/stub classes are in retrace/daemon/glframe_retrace_skeleton.hpp and retrace/daemon/glframe_retrace_stub.hpp
 
 [[UI design]]
+
+[[server design]]
