@@ -20,3 +20,5 @@ The skeleton/stub classes are in retrace/daemon/glframe_retrace_skeleton.hpp and
 [[UI design]]
 
 [[server design]]
+
+[[IFrameRetrace]]
