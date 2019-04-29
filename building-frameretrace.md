@@ -74,7 +74,7 @@ Windows compilation is made easier by using chocolatey for installing most depen
     > git clone https://github.com/janesma/apitrace.git
     > mkdir apitrace\build
     > cd apitrace/build
-    > cmake -G "Visual Studio 14 2015" ..
+    > cmake -G "Visual Studio 14 2015" -A x64 ..
 
 ## Notes
 Frameretrace uses the INTEL_performance_query extension which is implemented by recent Mesa and Linux:
