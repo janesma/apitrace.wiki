@@ -62,7 +62,14 @@ On Debian, the following qt/qml packages are required for frameretrace (runtime)
 * qml-module-qtquick-templates2
 
 ## Building on Windows
-TODO: provide build instructions for windows.
+
+Windows compilation is made easier by using chocolatey for installing dependencies.  You may have to specify the paths for these commands, but basically you want to:
+
+    > chocolatey install directx windows-sdk-8.1 cmake git
+    > git clone https://github.com/janesma/apitrace.git
+    > mkdir apitrace\build
+    > cd apitrace/build
+    > cmake -G "Visual Studio 14 2015" ..
 
 ## Notes
 Frameretrace uses the INTEL_performance_query extension which is implemented by recent Mesa and Linux:
