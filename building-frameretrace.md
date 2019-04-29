@@ -63,7 +63,9 @@ On Debian, the following qt/qml packages are required for frameretrace (runtime)
 
 ## Building on Windows
 
-Windows compilation is made easier by using chocolatey for installing dependencies.  You may have to specify the paths for these commands, but basically you want to:
+Download and install Qt for your visual studio version.
+
+Windows compilation is made easier by using chocolatey for installing most dependencies.  You may have to specify the paths for these commands, but basically you want to:
 
     > chocolatey install directx windows-sdk-8.1 cmake git python2 protoc
     > git clone https://github.com/janesma/apitrace.git
