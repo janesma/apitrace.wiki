@@ -70,7 +70,7 @@ Download and install software that cannot be installed via chocolatey:
 
 Windows compilation is made easier by using chocolatey for installing most dependencies.  You may have to specify the paths for these commands, but basically you want to:
 
-    > choco install directx windows-sdk-10.0 cmake git python2 protoc
+    > choco install directx windows-sdk-10.0 cmake git python3 protoc
     > git clone https://github.com/janesma/apitrace.git
     > mkdir apitrace\build
     > cd apitrace/build
