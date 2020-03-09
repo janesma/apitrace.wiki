@@ -1,3 +1,13 @@
+THIS PROJECT HAS MOVED
+
+FrameRetrace has been updated with Meson build support, which enables building with Apitrace as a library rather than forking Apitrace.
+
+Get the project here:
+
+https://gitlab.freedesktop.org/majanes/frameretrace
+
+
+
 The frameretrace branch of Apitrace is an effort to create a frame-analysis UI based on Apitrace.  Limiting retrace to a single frame or group of frames allows the user to repeatedly and rapidly play the frame's calls without retracing the whole trace file.  
 
 The existing qapitrace tool provides access to many aspects of a trace file.  Unfortunately, the command-line interface to the retrace tool limits the usability of qapitrace.  Accessing details for a frame or api call results in a full playback of the trace, which can be time consuming.  The process of debugging or optimizing a trace often requires exploration of the trace file, which is hampered by the slow retrace.
